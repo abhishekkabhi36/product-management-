@@ -1,1 +1,39 @@
-# product-management-
+📦 Product Management System
+
+A backend application developed using **Java and Spring Boot** to manage product information through REST APIs.
+
+## 🚀 About the Project
+
+The Product Management System is a backend web application built using Spring Boot. It provides REST API functionality to manage product records and perform basic product management operations.
+
+## ✨ Features
+
+- Add new products
+- View product details
+- Update product information
+- Delete products
+- REST API-based backend
+
+## 🛠️ Tech Stack
+
+- Java
+- Spring Boot
+- Maven
+- REST API
+- GitHub
+
+## ⚙️ How to Run
+
+1. Clone the repository.
+2. Open the project in Eclipse.
+3. Make sure Java is installed.
+4. Run the Spring Boot application.
+5. Access the API using your API testing tool or frontend.
+
+## 📌 Project Purpose
+
+This project was developed to learn and implement backend development using Java, Spring Boot, and REST API concepts.
+
+---
+
+**Developed as a Java Spring Boot Product Management project.**
