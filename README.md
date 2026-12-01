@@ -37,3 +37,32 @@ This project was developed to learn and implement backend development using Java
 ---
 
 **Developed as a Java Spring Boot Product Management project.**
+## 🔗 API Endpoints
+
+Base URL: `http://localhost:8080`
+
+### 📦 Product CRUD APIs
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/v1/products` | Get all products |
+| POST | `/api/v1/products` | Add a new product |
+| GET | `/api/v1/products/{id}` | Get product by ID |
+| PUT | `/api/v1/products/{id}` | Update product |
+| DELETE | `/api/v1/products/{id}` | Delete product |
+
+### 📊 Report APIs
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/v1/products/reports/price?minPrice=` | Filter products by minimum price |
+| GET | `/api/v1/products/reports/category?category=` | Filter products by category |
+| GET | `/api/v1/products/reports/top-stock?limit=` | Get products with top stock |
+
+### 📝 Product Fields
+
+- **ProductID** – Automatically generated ID
+- **ProductName** – Name of the product
+- **Category** – Product category
+- **Price** – Product price (must be greater than 0)
+- **Quantity** – Product stock quantity (cannot be negative)
